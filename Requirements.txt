@@ -1,0 +1,7 @@
+# Order service : Spring boot 
+- save the order to static list on endpoint 
+- before saving the order the order service need to communicate with shipping service to get the available company to ship based on the country
+# Shippement service : go
+- return Coompany name based on country requested 
+- this is a mock api so return requested_country + faker name
+

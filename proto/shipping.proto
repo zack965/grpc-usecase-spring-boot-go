@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package shipping;
+
+option go_package = "shipping-service-go/shippingpb";
+
+service ShippingService {
+  rpc GetShippingOptions (ShippingRequest) returns (ShippingResponse);
+}
+
+message ShippingRequest {
+  string country = 1;
+}
+
+message ShippingResponse {
+  repeated string companies = 1;
+}
